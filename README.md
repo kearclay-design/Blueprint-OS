@@ -1,23 +1,21 @@
 # Blueprint OS
 
-Blueprint OS is a contractor management platform built with Google Sheets and Google Apps Script.
-
-## Vision
-
-Replace expensive contractor software with a modern, affordable operating system for small businesses.
-
-## Features
-
-- Dashboard
-- Customer CRM
-- Estimate Builder
-- Job Management
-- Scheduling
-- Reports
-- AI Assistant (planned)
-
 ## Status
+🟢 Active Development
 
-🚧 Version 0.1 - In Development
+## Current Version
+v0.1.0
 
-Built by Clay Kear
+## Current Sprint
+Sprint 2 – Live Customer CRM
+
+## Completed
+- ✅ Web App
+- ✅ Navigation
+- ✅ Dashboard Shell
+
+## In Progress
+- 🔄 Customer CRM
+
+## Next
+- Estimate Builder
